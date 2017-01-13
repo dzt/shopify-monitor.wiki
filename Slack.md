@@ -1,5 +1,3 @@
-# Slack Setup and Usage
-
 ## Setting Up
 
 Go to your organizations Apps & Integrations page. It should look like this;
