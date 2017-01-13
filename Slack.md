@@ -1,3 +1,5 @@
+![Imgur](http://i.imgur.com/vsx9m5G.png)
+
 ## Setting Up
 
 Go to your organizations Apps & Integrations page. It should look like this;
