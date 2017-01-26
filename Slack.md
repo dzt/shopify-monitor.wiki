@@ -26,3 +26,5 @@ How to configure:
 1. Set the command name to `/monitor` or whatever you want to name it
 1. Set the URL to <domain/ip to shopify-monitor webserver>/command/status
 1. Make sure the Method type is `POST` and if so continue on and customize it however you like, just don't change the values instructed to input.
+
+[Video showing how to setup public link to server](http://streamable.com/ofetm)
